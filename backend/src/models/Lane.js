@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import Board from "./Board";
+import Board from "./Board.js";
 
 const LaneSchema=new mongoose.Schema(
     {
