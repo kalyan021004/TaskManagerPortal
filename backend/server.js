@@ -2,8 +2,7 @@ import http, { METHODS } from "http"
 import { Server } from "socket.io"
 import dotenv from "dotenv"
 import app from "./app.js"
-import {initBoardSocket} from "./sockets/boardSocket.js"
-
+import { initBoardSocket } from "./src/sockets/boardSocket.js";
 dotenv.config();
 
 const PORT=process.env.PORT || 5000;
